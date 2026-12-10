@@ -9,7 +9,7 @@
 | 🌐 **Веб-майстерня** — інтенсив | 25 | HTML, CSS, JavaScript, SQL, бекенд, AI у швидкому темпі | [`/25/`](https://chabanroman.github.io/web-lessons/25/) |
 | 🌐 **Веб-майстерня** — повний курс | 38 | те саме спокійніше, з Git, налагодженням і практикумами | [`/38/`](https://chabanroman.github.io/web-lessons/38/) |
 | 📗 **Таблиці-майстерня** | 14 | Google Sheets: формули, логіка, пошук, діаграми, зведені таблиці, Forms, дашборд | [`/sheets/`](https://chabanroman.github.io/web-lessons/sheets/) |
-| 📷 **Фотокурс Sony A7 IV + Tamron 28–75 G2** | 15 модулів + 2 додатки | фотографія з нуля: кнопки, меню, режими, AF, 27 сценаріїв, 14 днів практики, шпаргалки, PDF | [`/photo/`](https://chabanroman.github.io/web-lessons/photo/) |
+| 📷 **Фотокурс Sony A7 IV + Tamron 28–75 G2** | 15 модулів + 2 додатки + інструменти | «Йду знімати» (27 сюжетів з кроками й поясненнями), базові налаштування 1·2·3, лабораторія світла, золота година, тренажер, пошук, 14 днів практики, PDF | [`/photo/`](https://chabanroman.github.io/web-lessons/photo/) |
 | 🐍 **Python-майстерня** | 24 | Python з нуля: від print() до pandas і графіків; код запускається прямо в браузері | [`/python/`](https://chabanroman.github.io/web-lessons/python/) |
 
 ---

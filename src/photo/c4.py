@@ -34,9 +34,9 @@ SC = [
 ]
 
 
-def card(s):
+def card(s, i=0):
     (t, ic, mode, fl, ap, ss, iso, ev, af, area, subj, drive, wb, pos, light, err, dark, bright, blur) = s
-    return f'''<article class="scard"><h4><span>{ic}</span>{t}</h4>
+    return f'''<article class="scard" id="sc-{i}"><h4><span>{ic}</span>{t}</h4>
 <div class="params"><div><i>Режим</i><b>{mode}</b></div><div><i>Фокусна</i><b>{fl}</b></div><div><i>Діафрагма</i><b>{ap}</b></div><div><i>Витримка</i><b>{ss}</b></div>
 <div><i>ISO</i><b>{iso}</b></div><div><i>Експокорекція</i><b>{ev}</b></div><div><i>AF</i><b>{af}</b></div><div><i>Зона</i><b>{area}</b></div>
 <div><i>Розпізнавання</i><b>{subj}</b></div><div><i>Протяжка</i><b>{drive}</b></div><div><i>Баланс білого</i><b>{wb}</b></div></div>
@@ -45,7 +45,7 @@ def card(s):
 
 
 m8 = [box("key", "<p>Це <b>стартові точки, а не універсальні рецепти</b>. Їх склав фотограф, в офіційній документації таких рецептів немає. Адаптуйте їх так: <b>менше світла</b> → спершу ISO (до 6400–12800), потім ширша діафрагма, і лише в крайньому разі довша витримка. <b>Швидший рух</b> → коротша витримка (на кожне подвоєння швидкості — удвічі коротша). <b>Хочете більше фону в різкості</b> → закрийте діафрагму на 1–2 стопи. «M+ISO AUTO» означає: ви ставите діафрагму і витримку, камера — ISO, а експокорекція працює.</p>"),
-      '<div class="scards">' + "".join(card(s) for s in SC) + '</div>',
+      '<div class="scards">' + "".join(card(s, i) for i, s in enumerate(SC)) + '</div>',
       box("off", "<p>Нагадування з документації: <b>Electronic Shutter</b> несумісний зі спалахом і Bulb. <b>Anti-flicker Shoot.</b> не працює з електронним затвором і у відео. <b>ISO AUTO Min. SS</b> діє лише в P і A.</p>"),
       src(hg("TP1000640843", "ISO AUTO Min. SS"), hg("TP1000659392", "Anti-flicker Set."), hg("TP1000653537", "Shutter Type"))]
 M8 = module(8, "m8", "Готові налаштування для 27 ситуацій", "Картки-рецепти для портретів, дітей, сцени, церкви, подорожей, пейзажів, ночі, їжі й інших сюжетів, а також що змінити, якщо кадр темний, світлий чи розмитий.", "".join(m8))
